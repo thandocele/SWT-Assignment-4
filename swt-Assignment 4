@@ -1,0 +1,64 @@
+ Assignment 4 : Test Design Techniques 🎯
+
+In this assignment, you'll dive into key test design techniques! 🚀 You'll explore the differences between black-box 🏴 and white-box ⚪ testing, learn how equivalence partitioning reduces test cases 🧑‍💻, and discover why boundary value analysis is a game-changer for edge cases 🚧. Plus, you'll tackle decision tables 🗂️ and apply state transition testing 🔄 to real-world scenarios. Get ready to level up your testing skills! 🎮
+1. Black-Box vs. White-Box Testing
+Black-Box Testing focuses on evaluating the functionality of the software without any knowledge of its internal code structure. Testers assess inputs and expected outputs, ensuring the system behaves as specified. This approach is ideal for validating user requirements and system behavior.
+
+White-Box Testing, on the other hand, involves testing the internal structures or workings of an application. Testers have access to the source code and design documents, allowing them to verify the flow of inputs through the code, internal logic, and data structures. This method is essential for identifying hidden errors and optimizing code efficiency.
+
+🧩 2. Equivalence Partitioning
+Equivalence Partitioning divides input data into partitions that are treated the same by the system. The idea is that testing one condition from each partition is representative of testing all conditions within that partition, thereby reducing the number of test cases.
+
+For example, if a system accepts ages between 18 and 60, the input values can be divided into:
+
+Invalid Partition 1: Ages less than 18
+
+Valid Partition: Ages between 18 and 60
+
+Invalid Partition 2: Ages greater than 60
+
+By selecting test cases from each partition, testers can efficiently validate the system's behavior without redundant tests.
+
+🚧 3. Boundary Value Analysis (BVA)
+Boundary Value Analysis focuses on testing the boundaries between partitions. Since errors often occur at the edges of input ranges, this technique involves selecting test cases at:
+
+The minimum value
+
+Just below the minimum
+
+A nominal value
+
+Just above the maximum
+
+The maximum value
+
+Continuing with the age example, test cases would include ages like 17, 18, 19, 59, 60, and 61 to ensure the system handles boundary conditions correctly.
+
+🗂️ 4. Decision Tables
+Decision Tables are used to model complex business logic by representing conditions and their corresponding actions in a tabular format. This technique is particularly useful when multiple conditions influence the outcome, and it helps in ensuring that all possible combinations are tested.
+
+For instance, in a loan approval system, conditions might include credit score, income level, and employment status. The decision table would map these conditions to the appropriate actions, such as approve, deny, or request more information.
+
+🔄 5. State Transition Testing
+State Transition Testing is used to validate the behavior of a system as it transitions between different states. This technique is particularly useful for systems with finite states, such as user authentication processes or workflow systems.
+
+Test cases are designed to cover:
+
+Valid state transitions
+
+Invalid state transitions
+
+Transitions triggered by events or inputs
+
+By ensuring all possible state transitions are tested, this technique helps in identifying issues related to state management and event handling.
+
+🎮 Level Up Your Testing Skills
+To enhance your proficiency in these test design techniques:
+
+Practice: Apply these techniques to real-world scenarios and projects.
+
+Tools: Familiarize yourself with testing tools that support these techniques, such as JUnit for unit testing, Selenium for functional testing, and JIRA for test case management.
+
+Collaboration: Work with cross-functional teams to understand different perspectives and improve test coverage.
+
+Remember, effective testing is not just about finding defects but also about ensuring the software meets user expectations and performs reliably under various conditions.
